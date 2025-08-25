@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_7a8f64a3caa248f977057e40f8afb5eb {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+<div style="position: fixed; bottom: 20px; left: 20px; z-index: 9999; background: white; padding: 10px; border: 1px solid #444; font-size: 13px;">
+<b>Cartografía de la represión (1968–1978)</b><br>
+<span style="color:#d9534f;">■</span> Instalación militar &nbsp;
+<span style="color:#613583;">■</span> Domicilio DFS &nbsp;
+<span style="color:#f0ad4e;">■</span> Gobierno federal &nbsp;<br>
+<span style="color:#0275d8;">■</span> Institución municipal &nbsp;
+<span style="color:#5cb85c;">■</span> Otro espacio &nbsp;
+<span style="color:#3d8b3d;">■</span> Espacio abierto
+</div>
+    
+            <div class="folium-map" id="map_7a8f64a3caa248f977057e40f8afb5eb" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_7a8f64a3caa248f977057e40f8afb5eb = L.map(
+                "map_7a8f64a3caa248f977057e40f8afb5eb",
+                {
+                    center: [20.676, -103.35],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 12,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_0a17761a45e3d522f7524dee8f87e502 = L.tileLayer(
+                "https://cartodb-basemaps-{s}.global.ssl.fastly.net/light_all/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"http://cartodb.com/attributions\"\u003eCartoDB\u003c/a\u003e, CartoDB \u003ca href =\"http://cartodb.com/attributions\"\u003eattributions\u003c/a\u003e", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_7a8f64a3caa248f977057e40f8afb5eb);
+        
+    
+            var feature_group_1a7440f877a9683440521ce1b7d8ca05 = L.featureGroup(
+                {}
+            ).addTo(map_7a8f64a3caa248f977057e40f8afb5eb);
+        
+    
+            var marker_2c7bb4ca947dfd4177113613196425ac = L.marker(
+                [20.7318301, -103.455715],
+                {}
+            ).addTo(feature_group_1a7440f877a9683440521ce1b7d8ca05);
+        
+    
+            var icon_fd5dd2f74666be9d194d9fa795cfef36 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_2c7bb4ca947dfd4177113613196425ac.setIcon(icon_fd5dd2f74666be9d194d9fa795cfef36);
+        
+    
+        var popup_48f9c41c1fa8ed9064a3ee08c94d0b8e = L.popup({"maxWidth": 450});
+
+        
+            var html_86683b8491ee863fc7b343d3a6a3ef4d = $(`<div id="html_86683b8491ee863fc7b343d3a6a3ef4d" style="width: 100.0%; height: 100.0%;">     <div style='font-size:14px'>       <b>15ª Zona Militar</b><br>       <i>Av. Ramón Corona 4100, Zapopan, Jalisco, México</i><br>       <b>Tipo:</b> Instalación militar<br>       <b>Coordenadas:</b> 20.7318301, -103.455715<br>       <b>Descripción:</b> Instalación castrense asociada a la 15ª Zona Militar y operaciones contrainsurgentes (1968–1978).<br>              <b>Fuentes:</b><ul><li>Dutrénit-Bielous, S. & Ramírez-Rivera, B. (2020). Cárceles clandestinas en México durante la Guerra Fría.</li><li>De Dios Corona, S. R. (2004). La historia que no pudieron borrar: la guerra sucia en Jalisco, 1970–1985.</li><li>Entrevistas a sobrevivientes y periodistas (junio de 2020 y junio de 2025).</li></ul>     </div>     </div>`)[0];
+            popup_48f9c41c1fa8ed9064a3ee08c94d0b8e.setContent(html_86683b8491ee863fc7b343d3a6a3ef4d);
+        
+
+        marker_2c7bb4ca947dfd4177113613196425ac.bindPopup(popup_48f9c41c1fa8ed9064a3ee08c94d0b8e)
+        ;
+
+        
+    
+    
+            var marker_4974c855c763400a38a1cdfeeba0df3e = L.marker(
+                [20.532161, -104.036689],
+                {}
+            ).addTo(feature_group_1a7440f877a9683440521ce1b7d8ca05);
+        
+    
+            var icon_a307c1a65a7b990751f1f24de0e12888 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_4974c855c763400a38a1cdfeeba0df3e.setIcon(icon_a307c1a65a7b990751f1f24de0e12888);
+        
+    
+        var popup_6f938013830a665dc794e8c28b77b563 = L.popup({"maxWidth": 450});
+
+        
+            var html_3ea3f0d9509c6dfa1ff0b9b99da0aaa8 = $(`<div id="html_3ea3f0d9509c6dfa1ff0b9b99da0aaa8" style="width: 100.0%; height: 100.0%;">     <div style='font-size:14px'>       <b>32 Batallón de Infantería</b><br>       <i>Carretera Salvador Esquer Apodaca 244, La Reyna, Ameca, Jalisco, México</i><br>       <b>Tipo:</b> Instalación militar<br>       <b>Coordenadas:</b> 20.532161, -104.036689<br>       <b>Descripción:</b> Instalación castrense asociada a la 15ª Zona Militar y operaciones contrainsurgentes (1968–1978).<br>              <b>Fuentes:</b><ul><li>Dutrénit-Bielous, S. & Ramírez-Rivera, B. (2020). Cárceles clandestinas en México durante la Guerra Fría.</li><li>De Dios Corona, S. R. (2004). La historia que no pudieron borrar: la guerra sucia en Jalisco, 1970–1985.</li><li>Entrevistas a sobrevivientes y periodistas (junio de 2020 y junio de 2025).</li></ul>     </div>     </div>`)[0];
+            popup_6f938013830a665dc794e8c28b77b563.setContent(html_3ea3f0d9509c6dfa1ff0b9b99da0aaa8);
+        
+
+        marker_4974c855c763400a38a1cdfeeba0df3e.bindPopup(popup_6f938013830a665dc794e8c28b77b563)
+        ;
+
+        
+    
+    
+            var marker_62ec378eb11dd7540ceea3f6b4f556f8 = L.marker(
+                [20.6862433, -103.351187],
+                {}
+            ).addTo(feature_group_1a7440f877a9683440521ce1b7d8ca05);
+        
+    
+            var icon_dea8720f2f247b37aebee93ab4ac465d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_62ec378eb11dd7540ceea3f6b4f556f8.setIcon(icon_dea8720f2f247b37aebee93ab4ac465d);
+        
+    
+        var popup_6f65fbe784c041258f18403500d2eb92 = L.popup({"maxWidth": 450});
+
+        
+            var html_2ba9fa85600a98b725cf45135a2e9702 = $(`<div id="html_2ba9fa85600a98b725cf45135a2e9702" style="width: 100.0%; height: 100.0%;">     <div style='font-size:14px'>       <b>Cuartel del ejército</b><br>       <i>Contreras Medellín 625, Guadalajara Centro, Jalisco, México</i><br>       <b>Tipo:</b> Instalación militar<br>       <b>Coordenadas:</b> 20.6862433, -103.351187<br>       <b>Descripción:</b> Instalación castrense asociada a la 15ª Zona Militar y operaciones contrainsurgentes (1968–1978).<br>       <b>Personas relacionadas (indicios):</b><ul><li>(varios testimonios)</li></ul>       <b>Fuentes:</b><ul><li>Dutrénit-Bielous, S. & Ramírez-Rivera, B. (2020). Cárceles clandestinas en México durante la Guerra Fría.</li><li>De Dios Corona, S. R. (2004). La historia que no pudieron borrar: la guerra sucia en Jalisco, 1970–1985.</li><li>Entrevistas a sobrevivientes y periodistas (junio de 2020 y junio de 2025).</li></ul>     </div>     </div>`)[0];
+            popup_6f65fbe784c041258f18403500d2eb92.setContent(html_2ba9fa85600a98b725cf45135a2e9702);
+        
+
+        marker_62ec378eb11dd7540ceea3f6b4f556f8.bindPopup(popup_6f65fbe784c041258f18403500d2eb92)
+        ;
+
+        
+    
+    
+            var marker_4b809f18c62eb56a3643757bd0e42343 = L.marker(
+                [20.6810728, -103.349934],
+                {}
+            ).addTo(feature_group_1a7440f877a9683440521ce1b7d8ca05);
+        
+    
+            var icon_1da2804a2765721a4a18283db1ee4e93 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_4b809f18c62eb56a3643757bd0e42343.setIcon(icon_1da2804a2765721a4a18283db1ee4e93);
+        
+    
+        var popup_cfb494f4345a7103742b451251af0f55 = L.popup({"maxWidth": 450});
+
+        
+            var html_bdd2262ebb922bde6a6c330de93ac4bd = $(`<div id="html_bdd2262ebb922bde6a6c330de93ac4bd" style="width: 100.0%; height: 100.0%;">     <div style='font-size:14px'>       <b>Ex Sede de la 15ª zona militar (Edificio Arroniz)</b><br>       <i>Ignacio Zaragoza 224, Guadalajara Centro, Jalisco, México</i><br>       <b>Tipo:</b> Instalación militar<br>       <b>Coordenadas:</b> 20.6810728, -103.349934<br>       <b>Descripción:</b> Instalación castrense asociada a la 15ª Zona Militar y operaciones contrainsurgentes (1968–1978).<br>       <b>Personas relacionadas (indicios):</b><ul><li>(uso militar histórico, referencias periodísticas)</li></ul>       <b>Fuentes:</b><ul><li>Dutrénit-Bielous, S. & Ramírez-Rivera, B. (2020). Cárceles clandestinas en México durante la Guerra Fría.</li><li>De Dios Corona, S. R. (2004). La historia que no pudieron borrar: la guerra sucia en Jalisco, 1970–1985.</li><li>Entrevistas a sobrevivientes y periodistas (junio de 2020 y junio de 2025).</li></ul>     </div>     </div>`)[0];
+            popup_cfb494f4345a7103742b451251af0f55.setContent(html_bdd2262ebb922bde6a6c330de93ac4bd);
+        
+
+        marker_4b809f18c62eb56a3643757bd0e42343.bindPopup(popup_cfb494f4345a7103742b451251af0f55)
+        ;
+
+        
+    
+    
+            var feature_group_ae3cf35001f7cac68aa58930b5e4f52a = L.featureGroup(
+                {}
+            ).addTo(map_7a8f64a3caa248f977057e40f8afb5eb);
+        
+    
+            var marker_d5b66f54cc9d43da8c196a3cfa9baf4c = L.marker(
+                [20.79501003043052, -103.34288580846484],
+                {}
+            ).addTo(feature_group_ae3cf35001f7cac68aa58930b5e4f52a);
+        
+    
+            var icon_d3ab2d4e951f072f681cac60fa9a7e0c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkgreen", "prefix": "glyphicon"}
+            );
+            marker_d5b66f54cc9d43da8c196a3cfa9baf4c.setIcon(icon_d3ab2d4e951f072f681cac60fa9a7e0c);
+        
+    
+        var popup_714dae26a3fb865bd9110fd9a7e3a8de = L.popup({"maxWidth": 450});
+
+        
+            var html_e6d240c821169b6d032e5d37d20d57a2 = $(`<div id="html_e6d240c821169b6d032e5d37d20d57a2" style="width: 100.0%; height: 100.0%;">     <div style='font-size:14px'>       <b>Barranca de Oblatos (Cascada Cola de Caballo)</b><br>       <i>cascada Cola de Caballo</i><br>       <b>Tipo:</b> Espacio abierto<br>       <b>Coordenadas:</b> 20.79501003043052, -103.34288580846484<br>       <b>Descripción:</b> Área abierta utilizada estratégica o logísticamente en el periodo.<br>              <b>Fuentes:</b><ul><li>Dutrénit-Bielous, S. & Ramírez-Rivera, B. (2020). Cárceles clandestinas en México durante la Guerra Fría.</li><li>De Dios Corona, S. R. (2004). La historia que no pudieron borrar: la guerra sucia en Jalisco, 1970–1985.</li><li>Entrevistas a sobrevivientes y periodistas (junio de 2020 y junio de 2025).</li></ul>     </div>     </div>`)[0];
+            popup_714dae26a3fb865bd9110fd9a7e3a8de.setContent(html_e6d240c821169b6d032e5d37d20d57a2);
+        
+
+        marker_d5b66f54cc9d43da8c196a3cfa9baf4c.bindPopup(popup_714dae26a3fb865bd9110fd9a7e3a8de)
+        ;
+
+        
+    
+    
+            var marker_00f8d91fe9cdabad199d54a7c63e56c0 = L.marker(
+                [20.670999, -103.266333],
+                {}
+            ).addTo(feature_group_ae3cf35001f7cac68aa58930b5e4f52a);
+        
+    
+            var icon_fd969da23159ff3c5544f26a5aed7ab2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkgreen", "prefix": "glyphicon"}
+            );
+            marker_00f8d91fe9cdabad199d54a7c63e56c0.setIcon(icon_fd969da23159ff3c5544f26a5aed7ab2);
+        
+    
+        var popup_15d0d3c9de3b4e9b4df14aa13f1f92e9 = L.popup({"maxWidth": 450});
+
+        
+            var html_0694bdb37230e2c614f822f5f28e2343 = $(`<div id="html_0694bdb37230e2c614f822f5f28e2343" style="width: 100.0%; height: 100.0%;">     <div style='font-size:14px'>       <b>Presa de Osorio (Parque de La Solidaridad)</b><br>       <i>actual parque de La Solidaridad, Guadalajara</i><br>       <b>Tipo:</b> Espacio abierto<br>       <b>Coordenadas:</b> 20.670999, -103.266333<br>       <b>Descripción:</b> Área abierta utilizada estratégica o logísticamente en el periodo.<br>       <b>Personas relacionadas (indicios):</b><ul><li>(uso territorial vinculado a vigilancia)</li></ul>       <b>Fuentes:</b><ul><li>Dutrénit-Bielous, S. & Ramírez-Rivera, B. (2020). Cárceles clandestinas en México durante la Guerra Fría.</li><li>De Dios Corona, S. R. (2004). La historia que no pudieron borrar: la guerra sucia en Jalisco, 1970–1985.</li><li>Entrevistas a sobrevivientes y periodistas (junio de 2020 y junio de 2025).</li></ul>     </div>     </div>`)[0];
+            popup_15d0d3c9de3b4e9b4df14aa13f1f92e9.setContent(html_0694bdb37230e2c614f822f5f28e2343);
+        
+
+        marker_00f8d91fe9cdabad199d54a7c63e56c0.bindPopup(popup_15d0d3c9de3b4e9b4df14aa13f1f92e9)
+        ;
+
+        
+    
+    
+            var feature_group_67f50c6438671e342c3d92efd925c71b = L.featureGroup(
+                {}
+            ).addTo(map_7a8f64a3caa248f977057e40f8afb5eb);
+        
+    
+            var marker_5f001b9c1bba87ef077964713889a928 = L.marker(
+                [20.643014, -103.3868214],
+                {}
+            ).addTo(feature_group_67f50c6438671e342c3d92efd925c71b);
+        
+    
+            var icon_b484ff3cf9dafcf91a4d52789a586ac3 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_5f001b9c1bba87ef077964713889a928.setIcon(icon_b484ff3cf9dafcf91a4d52789a586ac3);
+        
+    
+        var popup_7cf59fc9d1f44a9c7f48b7abf6b88fc2 = L.popup({"maxWidth": 450});
+
+        
+            var html_7c51f36ff2b2a681aee0353e6eb27e8a = $(`<div id="html_7c51f36ff2b2a681aee0353e6eb27e8a" style="width: 100.0%; height: 100.0%;">     <div style='font-size:14px'>       <b>Comisaría de la Policía de Guadalajara</b><br>       <i>Avenida Cruz del Sur 2572, Jardines de la Cruz, Guadalajara, Jalisco, México</i><br>       <b>Tipo:</b> Institución municipal<br>       <b>Coordenadas:</b> 20.643014, -103.3868214<br>       <b>Descripción:</b> Corporación local (policía/servicio secreto) con participación en detenciones.<br>              <b>Fuentes:</b><ul><li>Dutrénit-Bielous, S. & Ramírez-Rivera, B. (2020). Cárceles clandestinas en México durante la Guerra Fría.</li><li>De Dios Corona, S. R. (2004). La historia que no pudieron borrar: la guerra sucia en Jalisco, 1970–1985.</li><li>Entrevistas a sobrevivientes y periodistas (junio de 2020 y junio de 2025).</li></ul>     </div>     </div>`)[0];
+            popup_7cf59fc9d1f44a9c7f48b7abf6b88fc2.setContent(html_7c51f36ff2b2a681aee0353e6eb27e8a);
+        
+
+        marker_5f001b9c1bba87ef077964713889a928.bindPopup(popup_7cf59fc9d1f44a9c7f48b7abf6b88fc2)
+        ;
+
+        
+    
+    
+            var marker_b56607d63c3fe7295109682e96dcbb12 = L.marker(
+                [20.6764272, -103.3992263],
+                {}
+            ).addTo(feature_group_67f50c6438671e342c3d92efd925c71b);
+        
+    
+            var icon_73af56ea1bed788dfa555c39af143a90 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_b56607d63c3fe7295109682e96dcbb12.setIcon(icon_73af56ea1bed788dfa555c39af143a90);
+        
+    
+        var popup_28fc5093c795b52b4c4115da350ce5cb = L.popup({"maxWidth": 450});
+
+        
+            var html_be3071500a20d2545f96e1e4d6354fe0 = $(`<div id="html_be3071500a20d2545f96e1e4d6354fe0" style="width: 100.0%; height: 100.0%;">     <div style='font-size:14px'>       <b>Sede del Servicio Secreto</b><br>       <i>Miguel Hidalgo y Costilla 400, Guadalajara, Jalisco, México</i><br>       <b>Tipo:</b> Institución municipal<br>       <b>Coordenadas:</b> 20.6764272, -103.3992263<br>       <b>Descripción:</b> Corporación local (policía/servicio secreto) con participación en detenciones.<br>              <b>Fuentes:</b><ul><li>Dutrénit-Bielous, S. & Ramírez-Rivera, B. (2020). Cárceles clandestinas en México durante la Guerra Fría.</li><li>De Dios Corona, S. R. (2004). La historia que no pudieron borrar: la guerra sucia en Jalisco, 1970–1985.</li><li>Entrevistas a sobrevivientes y periodistas (junio de 2020 y junio de 2025).</li></ul>     </div>     </div>`)[0];
+            popup_28fc5093c795b52b4c4115da350ce5cb.setContent(html_be3071500a20d2545f96e1e4d6354fe0);
+        
+
+        marker_b56607d63c3fe7295109682e96dcbb12.bindPopup(popup_28fc5093c795b52b4c4115da350ce5cb)
+        ;
+
+        
+    
+    
+            var feature_group_9254c7df1ea1fefe25fdd5b15f850913 = L.featureGroup(
+                {}
+            ).addTo(map_7a8f64a3caa248f977057e40f8afb5eb);
+        
+    
+            var marker_5614c5a0935ac4e843be59f47db33d7a = L.marker(
+                [20.689296, -103.332914],
+                {}
+            ).addTo(feature_group_9254c7df1ea1fefe25fdd5b15f850913);
+        
+    
+            var icon_a94f1f6797922ba6e579fc19e790607f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "purple", "prefix": "glyphicon"}
+            );
+            marker_5614c5a0935ac4e843be59f47db33d7a.setIcon(icon_a94f1f6797922ba6e579fc19e790607f);
+        
+    
+        var popup_36d9ddd7dd36f000ddfd046488777cb4 = L.popup({"maxWidth": 450});
+
+        
+            var html_ed455e0d6eb98d474e9d9fc8ce86f804 = $(`<div id="html_ed455e0d6eb98d474e9d9fc8ce86f804" style="width: 100.0%; height: 100.0%;">     <div style='font-size:14px'>       <b>Dirección Federal de Seguridad (Paricutín 95)</b><br>       <i>Paricutín 95, colonia Independencia Oriente, Guadalajara, Jalisco, México</i><br>       <b>Tipo:</b> Domicilio DFS<br>       <b>Coordenadas:</b> 20.689296, -103.332914<br>       <b>Descripción:</b> Inmueble operado por la Dirección Federal de Seguridad con fines de vigilancia, detención e interrogatorio.<br>       <b>Personas relacionadas (indicios):</b><ul><li>(domicilio operado por la DFS)</li></ul>       <b>Fuentes:</b><ul><li>Dutrénit-Bielous, S. & Ramírez-Rivera, B. (2020). Cárceles clandestinas en México durante la Guerra Fría.</li><li>De Dios Corona, S. R. (2004). La historia que no pudieron borrar: la guerra sucia en Jalisco, 1970–1985.</li><li>Entrevistas a sobrevivientes y periodistas (junio de 2020 y junio de 2025).</li></ul>     </div>     </div>`)[0];
+            popup_36d9ddd7dd36f000ddfd046488777cb4.setContent(html_ed455e0d6eb98d474e9d9fc8ce86f804);
+        
+
+        marker_5614c5a0935ac4e843be59f47db33d7a.bindPopup(popup_36d9ddd7dd36f000ddfd046488777cb4)
+        ;
+
+        
+    
+    
+            var marker_29998ca715cb43178072c2d4d9c3135e = L.marker(
+                [20.664682, -103.363197],
+                {}
+            ).addTo(feature_group_9254c7df1ea1fefe25fdd5b15f850913);
+        
+    
+            var icon_dd66dbcded2214d14739c5eeaf86fff4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "purple", "prefix": "glyphicon"}
+            );
+            marker_29998ca715cb43178072c2d4d9c3135e.setIcon(icon_dd66dbcded2214d14739c5eeaf86fff4);
+        
+    
+        var popup_20fb53cebfc5f703a9893b49be835411 = L.popup({"maxWidth": 450});
+
+        
+            var html_0ada4bec2b388c6f18b32ecffec97b6e = $(`<div id="html_0ada4bec2b388c6f18b32ecffec97b6e" style="width: 100.0%; height: 100.0%;">     <div style='font-size:14px'>       <b>Dirección Federal de Seguridad (Francia 1687)</b><br>       <i>Francia 1687, colonia Moderna, Guadalajara, Jalisco, México</i><br>       <b>Tipo:</b> Domicilio DFS<br>       <b>Coordenadas:</b> 20.664682, -103.363197<br>       <b>Descripción:</b> Inmueble operado por la Dirección Federal de Seguridad con fines de vigilancia, detención e interrogatorio.<br>       <b>Personas relacionadas (indicios):</b><ul><li>(domicilio operado por la DFS)</li></ul>       <b>Fuentes:</b><ul><li>Dutrénit-Bielous, S. & Ramírez-Rivera, B. (2020). Cárceles clandestinas en México durante la Guerra Fría.</li><li>De Dios Corona, S. R. (2004). La historia que no pudieron borrar: la guerra sucia en Jalisco, 1970–1985.</li><li>Entrevistas a sobrevivientes y periodistas (junio de 2020 y junio de 2025).</li></ul>     </div>     </div>`)[0];
+            popup_20fb53cebfc5f703a9893b49be835411.setContent(html_0ada4bec2b388c6f18b32ecffec97b6e);
+        
+
+        marker_29998ca715cb43178072c2d4d9c3135e.bindPopup(popup_20fb53cebfc5f703a9893b49be835411)
+        ;
+
+        
+    
+    
+            var marker_d88068671e7e90696ff983d6e51784a8 = L.marker(
+                [20.676411, -103.382157],
+                {}
+            ).addTo(feature_group_9254c7df1ea1fefe25fdd5b15f850913);
+        
+    
+            var icon_b3bf77e402927d29af83e9a8a00b84b9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "purple", "prefix": "glyphicon"}
+            );
+            marker_d88068671e7e90696ff983d6e51784a8.setIcon(icon_b3bf77e402927d29af83e9a8a00b84b9);
+        
+    
+        var popup_326cbd7f2c9426a03c96735641322207 = L.popup({"maxWidth": 450});
+
+        
+            var html_77582434541a57133816f9b3ad46c7f1 = $(`<div id="html_77582434541a57133816f9b3ad46c7f1" style="width: 100.0%; height: 100.0%;">     <div style='font-size:14px'>       <b>Dirección Federal de Seguridad (Hidalgo 2025)</b><br>       <i>Hidalgo 2025, Arcos Vallarta, Guadalajara, Jalisco, México</i><br>       <b>Tipo:</b> Domicilio DFS<br>       <b>Coordenadas:</b> 20.676411, -103.382157<br>       <b>Descripción:</b> Inmueble operado por la Dirección Federal de Seguridad con fines de vigilancia, detención e interrogatorio.<br>              <b>Fuentes:</b><ul><li>Dutrénit-Bielous, S. & Ramírez-Rivera, B. (2020). Cárceles clandestinas en México durante la Guerra Fría.</li><li>De Dios Corona, S. R. (2004). La historia que no pudieron borrar: la guerra sucia en Jalisco, 1970–1985.</li><li>Entrevistas a sobrevivientes y periodistas (junio de 2020 y junio de 2025).</li></ul>     </div>     </div>`)[0];
+            popup_326cbd7f2c9426a03c96735641322207.setContent(html_77582434541a57133816f9b3ad46c7f1);
+        
+
+        marker_d88068671e7e90696ff983d6e51784a8.bindPopup(popup_326cbd7f2c9426a03c96735641322207)
+        ;
+
+        
+    
+    
+            var marker_e7d86a5a449132fa6b92aedd998c9e7b = L.marker(
+                [20.666598, -103.372315],
+                {}
+            ).addTo(feature_group_9254c7df1ea1fefe25fdd5b15f850913);
+        
+    
+            var icon_0ad8b7fc605b6df6872108e9cd9de0e2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "purple", "prefix": "glyphicon"}
+            );
+            marker_e7d86a5a449132fa6b92aedd998c9e7b.setIcon(icon_0ad8b7fc605b6df6872108e9cd9de0e2);
+        
+    
+        var popup_2bc03d50c15e07c74eaa8061df3a3c5b = L.popup({"maxWidth": 450});
+
+        
+            var html_b44720bf1a5d5ed129b3504e497d64a3 = $(`<div id="html_b44720bf1a5d5ed129b3504e497d64a3" style="width: 100.0%; height: 100.0%;">     <div style='font-size:14px'>       <b>Dirección Federal de Seguridad (Niños Héroes 2173)</b><br>       <i>Niños Héroes 2173, colonia Americana, Guadalajara, Jalisco, México</i><br>       <b>Tipo:</b> Domicilio DFS<br>       <b>Coordenadas:</b> 20.666598, -103.372315<br>       <b>Descripción:</b> Inmueble operado por la Dirección Federal de Seguridad con fines de vigilancia, detención e interrogatorio.<br>              <b>Fuentes:</b><ul><li>Dutrénit-Bielous, S. & Ramírez-Rivera, B. (2020). Cárceles clandestinas en México durante la Guerra Fría.</li><li>De Dios Corona, S. R. (2004). La historia que no pudieron borrar: la guerra sucia en Jalisco, 1970–1985.</li><li>Entrevistas a sobrevivientes y periodistas (junio de 2020 y junio de 2025).</li></ul>     </div>     </div>`)[0];
+            popup_2bc03d50c15e07c74eaa8061df3a3c5b.setContent(html_b44720bf1a5d5ed129b3504e497d64a3);
+        
+
+        marker_e7d86a5a449132fa6b92aedd998c9e7b.bindPopup(popup_2bc03d50c15e07c74eaa8061df3a3c5b)
+        ;
+
+        
+    
+    
+            var marker_cec7cc751cfdee156b49ec0e197a8ca6 = L.marker(
+                [20.668131, -103.371918],
+                {}
+            ).addTo(feature_group_9254c7df1ea1fefe25fdd5b15f850913);
+        
+    
+            var icon_7d3eab7b3bc71b50925e23534925f65a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "purple", "prefix": "glyphicon"}
+            );
+            marker_cec7cc751cfdee156b49ec0e197a8ca6.setIcon(icon_7d3eab7b3bc71b50925e23534925f65a);
+        
+    
+        var popup_222b7aaf894bf390ecb7667ac938fa2e = L.popup({"maxWidth": 450});
+
+        
+            var html_8e99b7afc2fa8850df5e181b4f6e22f4 = $(`<div id="html_8e99b7afc2fa8850df5e181b4f6e22f4" style="width: 100.0%; height: 100.0%;">     <div style='font-size:14px'>       <b>Dirección Federal de Seguridad (Mexicaltzingo 2169)</b><br>       <i>Mexicaltzingo 2169, colonia Obrera, Guadalajara, Jalisco, México</i><br>       <b>Tipo:</b> Domicilio DFS<br>       <b>Coordenadas:</b> 20.668131, -103.371918<br>       <b>Descripción:</b> Inmueble operado por la Dirección Federal de Seguridad con fines de vigilancia, detención e interrogatorio.<br>              <b>Fuentes:</b><ul><li>Dutrénit-Bielous, S. & Ramírez-Rivera, B. (2020). Cárceles clandestinas en México durante la Guerra Fría.</li><li>De Dios Corona, S. R. (2004). La historia que no pudieron borrar: la guerra sucia en Jalisco, 1970–1985.</li><li>Entrevistas a sobrevivientes y periodistas (junio de 2020 y junio de 2025).</li></ul>     </div>     </div>`)[0];
+            popup_222b7aaf894bf390ecb7667ac938fa2e.setContent(html_8e99b7afc2fa8850df5e181b4f6e22f4);
+        
+
+        marker_cec7cc751cfdee156b49ec0e197a8ca6.bindPopup(popup_222b7aaf894bf390ecb7667ac938fa2e)
+        ;
+
+        
+    
+    
+            var feature_group_909efddb348c958505849a7f111bbfea = L.featureGroup(
+                {}
+            ).addTo(map_7a8f64a3caa248f977057e40f8afb5eb);
+        
+    
+            var marker_a38f67003dbeb611f74351fe834de2ee = L.marker(
+                [20.694932, -103.345269],
+                {}
+            ).addTo(feature_group_909efddb348c958505849a7f111bbfea);
+        
+    
+            var icon_22a0e766531fa59ab990ff9152e25f68 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_a38f67003dbeb611f74351fe834de2ee.setIcon(icon_22a0e766531fa59ab990ff9152e25f68);
+        
+    
+        var popup_24ea0bc5f0933b6e78a594a52f6f25a9 = L.popup({"maxWidth": 450});
+
+        
+            var html_9fb2941f8ddfe9f513cb392be0fb30a0 = $(`<div id="html_9fb2941f8ddfe9f513cb392be0fb30a0" style="width: 100.0%; height: 100.0%;">     <div style='font-size:14px'>       <b>Federación de Estudiantes de Guadalajara</b><br>       <i>Carlos Pereira 100, colonia Miraflores, Guadalajara, Jalisco, México</i><br>       <b>Tipo:</b> Otro espacio<br>       <b>Coordenadas:</b> 20.694932, -103.345269<br>       <b>Descripción:</b> Sitio con relevancia en la movilización y conflicto estudiantil.<br>              <b>Fuentes:</b><ul><li>Dutrénit-Bielous, S. & Ramírez-Rivera, B. (2020). Cárceles clandestinas en México durante la Guerra Fría.</li><li>De Dios Corona, S. R. (2004). La historia que no pudieron borrar: la guerra sucia en Jalisco, 1970–1985.</li><li>Entrevistas a sobrevivientes y periodistas (junio de 2020 y junio de 2025).</li></ul>     </div>     </div>`)[0];
+            popup_24ea0bc5f0933b6e78a594a52f6f25a9.setContent(html_9fb2941f8ddfe9f513cb392be0fb30a0);
+        
+
+        marker_a38f67003dbeb611f74351fe834de2ee.bindPopup(popup_24ea0bc5f0933b6e78a594a52f6f25a9)
+        ;
+
+        
+    
+    
+            var feature_group_530e1410170a7d8d131eeeb6099f4cd4 = L.featureGroup(
+                {}
+            ).addTo(map_7a8f64a3caa248f977057e40f8afb5eb);
+        
+    
+            var marker_dabb883b518a8acf5147453445624ca9 = L.marker(
+                [20.69853, -103.347583],
+                {}
+            ).addTo(feature_group_530e1410170a7d8d131eeeb6099f4cd4);
+        
+    
+            var icon_e23fa0e0a9c4888f4530021351363fb5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_dabb883b518a8acf5147453445624ca9.setIcon(icon_e23fa0e0a9c4888f4530021351363fb5);
+        
+    
+        var popup_200a390a0e57090abd183eea3a50fd6f = L.popup({"maxWidth": 450});
+
+        
+            var html_ac0a6ad26ff9f42f8df80e58d6f33d4a = $(`<div id="html_ac0a6ad26ff9f42f8df80e58d6f33d4a" style="width: 100.0%; height: 100.0%;">     <div style='font-size:14px'>       <b>Palacio Federal de Guadalajara</b><br>       <i>Alcalde 500, colonia Centro Barranquitas, Guadalajara, Jalisco, México</i><br>       <b>Tipo:</b> Gobierno federal<br>       <b>Coordenadas:</b> 20.69853, -103.347583<br>       <b>Descripción:</b> Dependencia federal con registro de detenciones y trámites de fichas signaléticas.<br>              <b>Fuentes:</b><ul><li>Dutrénit-Bielous, S. & Ramírez-Rivera, B. (2020). Cárceles clandestinas en México durante la Guerra Fría.</li><li>De Dios Corona, S. R. (2004). La historia que no pudieron borrar: la guerra sucia en Jalisco, 1970–1985.</li><li>Entrevistas a sobrevivientes y periodistas (junio de 2020 y junio de 2025).</li></ul>     </div>     </div>`)[0];
+            popup_200a390a0e57090abd183eea3a50fd6f.setContent(html_ac0a6ad26ff9f42f8df80e58d6f33d4a);
+        
+
+        marker_dabb883b518a8acf5147453445624ca9.bindPopup(popup_200a390a0e57090abd183eea3a50fd6f)
+        ;
+
+        
+    
+    
+            var marker_7ee3811bcd9db46bdbd8c3344af61479 = L.marker(
+                [20.672583, -103.373408],
+                {}
+            ).addTo(feature_group_530e1410170a7d8d131eeeb6099f4cd4);
+        
+    
+            var icon_c6cf7649c75cd0cf212fb666b0666b1a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_7ee3811bcd9db46bdbd8c3344af61479.setIcon(icon_c6cf7649c75cd0cf212fb666b0666b1a);
+        
+    
+        var popup_01bb1df2992faaacbae50e2e3febd910 = L.popup({"maxWidth": 450});
+
+        
+            var html_69f3ea3e6b85aa9ffef323957b4ebd60 = $(`<div id="html_69f3ea3e6b85aa9ffef323957b4ebd60" style="width: 100.0%; height: 100.0%;">     <div style='font-size:14px'>       <b>Procuraduría General de la República</b><br>       <i>Avenida Unión 199, colonia Americana, Guadalajara, Jalisco, México</i><br>       <b>Tipo:</b> Gobierno federal<br>       <b>Coordenadas:</b> 20.672583, -103.373408<br>       <b>Descripción:</b> Dependencia federal con registro de detenciones y trámites de fichas signaléticas.<br>       <b>Personas relacionadas (indicios):</b><ul><li>(detenciones y fichas signaléticas)</li></ul>       <b>Fuentes:</b><ul><li>Dutrénit-Bielous, S. & Ramírez-Rivera, B. (2020). Cárceles clandestinas en México durante la Guerra Fría.</li><li>De Dios Corona, S. R. (2004). La historia que no pudieron borrar: la guerra sucia en Jalisco, 1970–1985.</li><li>Entrevistas a sobrevivientes y periodistas (junio de 2020 y junio de 2025).</li></ul>     </div>     </div>`)[0];
+            popup_01bb1df2992faaacbae50e2e3febd910.setContent(html_69f3ea3e6b85aa9ffef323957b4ebd60);
+        
+
+        marker_7ee3811bcd9db46bdbd8c3344af61479.bindPopup(popup_01bb1df2992faaacbae50e2e3febd910)
+        ;
+
+        
+    
+    
+            var layer_control_9d71fa554cc3e09b764d27cb99ade227 = {
+                base_layers : {
+                    "cartodbpositron" : tile_layer_0a17761a45e3d522f7524dee8f87e502,
+                },
+                overlays :  {
+                    "Instalaci\u00f3n militar" : feature_group_1a7440f877a9683440521ce1b7d8ca05,
+                    "Espacio abierto" : feature_group_ae3cf35001f7cac68aa58930b5e4f52a,
+                    "Instituci\u00f3n municipal" : feature_group_67f50c6438671e342c3d92efd925c71b,
+                    "Domicilio DFS" : feature_group_9254c7df1ea1fefe25fdd5b15f850913,
+                    "Otro espacio" : feature_group_909efddb348c958505849a7f111bbfea,
+                    "Gobierno federal" : feature_group_530e1410170a7d8d131eeeb6099f4cd4,
+                },
+            };
+            L.control.layers(
+                layer_control_9d71fa554cc3e09b764d27cb99ade227.base_layers,
+                layer_control_9d71fa554cc3e09b764d27cb99ade227.overlays,
+                {"autoZIndex": true, "collapsed": false, "position": "topright"}
+            ).addTo(map_7a8f64a3caa248f977057e40f8afb5eb);
+        
+    
+        var customControl =  L.Control.extend({
+            options: { position: 'topright' },
+            onAdd: function (map) {
+                var container = L.DomUtil.create('div', 'leaflet-bar leaflet-control leaflet-control-custom');
+                container.style.backgroundColor = 'white';
+                container.style.padding = '6px';
+                container.style.cursor = 'pointer';
+                container.style.fontSize = '13px';
+                container.title = 'Resumen del proyecto';
+                container.innerHTML = 'ℹ️ Proyecto';
+                container.onclick = function(){
+                    var html = `<div style="font-size:13px;line-height:1.4">
+                    <b>Título:</b> Cartografía de sitios de detención y tortura en la ZMG (1968–1978)<br>
+                    <b>Descripción:</b> Mapa de lugares asociados a operaciones de represión estatal durante la Guerra Fría.<br>
+                    <b>Colaboran:</b> Comité Ureka Jalisco; ITESO (CUDJ, DIA).<br>
+                    <b>Notas:</b> Localizaciones preliminares sujetas a validación comunitaria.
+                    </div>`;
+                    L.popup().setLatLng(map.getCenter()).setContent(html).openOn(map);
+                }
+                return container;
+            }
+        });
+        map.addControl(new customControl());
+        
+</script>
+</html>
